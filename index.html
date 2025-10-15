@@ -1,0 +1,196 @@
+<!-- index.html -->
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>My Portfolio</title>
+    <!-- Google Fonts - Enhanced with Montserrat for modern look -->
+    <link href="https://fonts.googleapis.com/css2?family=Montserrat:wght@400;600;700&family=Poppins:wght@300;500&family=Roboto:wght@400;700&display=swap" rel="stylesheet">
+    <!-- Animate.css -->
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/animate.css/4.1.1/animate.min.css">
+    <!-- Font Awesome for icons -->
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.4.0/css/all.min.css">
+    <!-- Custom CSS -->
+    <link rel="stylesheet" href="style.css">
+    <!-- Favicon (replace with your own) -->
+    <link rel="icon" href="favicon.ico" type="image/x-icon">
+</head>
+<body>
+    <div id="particles-js"></div>
+    <header class="sticky-header">
+        <nav class="navbar">
+            <div class="navbar-brand">Portfolio</div>
+            <ul class="navbar-menu">
+                <li><a href="#profile">Profile</a></li>
+                <li><a href="#about">About</a></li>
+                <li><a href="#projects">Projects</a></li>
+                <li><a href="#skills">Skills</a></li>
+                <li><a href="#contact">Contact</a></li>
+            </ul>
+            <div class="theme-toggle">
+                <label class="switch">
+                    <input type="checkbox" id="theme-switch">
+                    <span class="slider"></span>
+                </label>
+            </div>
+            <div class="hamburger">
+                <span></span>
+                <span></span>
+                <span></span>
+            </div>
+        </nav>
+    </header>
+
+    <main>
+        <section id="profile" class="section hero-section">
+            <div class="profile-container animate__animated animate__zoomIn">
+                <div class="profile-photo-wrapper">
+                    <img src="abhiimg.jpeg" alt="Profile Photo" class="profile-photo">
+                    <div class="profile-overlay">
+                    </div>
+                </div>
+                <h1 class="animate__animated animate__bounceInDown" style="animation-delay: 0.5s;">Abhay Trivedi</h1>
+                <h2 class="animate__animated animate__bounceInUp" style="animation-delay: 0.7s;">Data Analyst</h2>
+                <p class="animate__animated animate__fadeIn" style="animation-delay: 1s;">Data Analyst with expertise in data cleaning, visualization, and statistical analysis to support data-driven decision-making. Skilled in Python, SQL, Excel, and visualization tools (Power BI/Tableau) to extract insights from complex datasets. Experienced in designing dashboards, building predictive models, and delivering actionable recommendations that improve efficiency and business performance</p>
+                <a href="abhiresume.pdf" download class="btn download-btn animate__animated animate__pulse" style="animation-delay: 1.2s;">Download Resume</a>
+            </div>
+        </section>
+
+        <section id="about" class="section about-section">
+            <h2 class="animate__animated animate__slideInLeft">About Me</h2>
+            <div class="about-content animate__animated animate__fadeInUp">
+                <p>Data Analyst with expertise in data cleaning, visualization, and statistical analysis to support data-driven decision-making..</p>
+                <p>My expertise includes data analytics with Python, Power Bi, Excel ,HTML, CSS, and JavaScript, as well as Java , CPP I'm also proficient in back-end technologies</p>
+                <ul class="about-list">
+                    <li class="animate__animated animate__zoomIn" style="animation-delay: 0.2s;"><i class="fas fa-check-circle"></i> Passionate about clean code and best practices.</li>
+                    <li class="animate__animated animate__zoomIn" style="animation-delay: 0.4s;"><i class="fas fa-check-circle"></i> Experienced in responsive design and cross-browser compatibility.</li>
+                    <li class="animate__animated animate__zoomIn" style="animation-delay: 0.6s;"><i class="fas fa-check-circle"></i> Committed to continuous learning and staying updated with industry trends.</li>
+                </ul>
+                <p>When I'm not coding, I enjoy hiking, reading tech blogs, and contributing to open-source projects.</p>
+            </div>
+        </section>
+
+        <section id="projects" class="section">
+            <h2 class="animate__animated animate__slideInLeft">Projects</h2>
+            <div class="projects-grid">
+                <!-- Project 1 -->
+                <div class="project-card animate__animated animate__flipInY">
+                    <div class="project-front">
+                        <h3>🚀 Resume Screener – AI-Powered Recruitment Tool</h3>
+                        <p>I built a smart Resume Screener in Python that automates the hiring process by extracting key details from resumes (skills, education, projects, certifications, etc.) and evaluating them against job requirements. It also generates structured, professional resume templates, making recruitment faster, more accurate, and efficient..</p>
+                        <div class="tech-stack">
+                            <i class="fab fa-python"></i>
+                            <i class="fab fa-html5"></i>
+                            <i class="fab fa-css3-alt"></i>
+                        </div>
+                    </div>
+                    <div class="project-back">
+                        <a href="https://github.com/username/project1" target="_blank" class="btn">Source Code</a>
+                    </div>
+                </div>
+                <!-- Project 2 -->
+                <div class="project-card animate__animated animate__flipInY" style="animation-delay: 0.2s;">
+                    <div class="project-front">
+                        <h3>📘 Smart Study Assistant – AI-Powered Learning Tool</h3>
+                        <p>I developed a Smart Study Assistant in Python that helps students and learners by generating MCQs, fill-in-the-blank questions, and theory-based summaries from uploaded notes or text. It automates study material creation, making exam preparation more interactive, efficient, and personalized.</p>
+                        <div class="tech-stack">
+                            <i class="fab fa-python"></i>
+                            <i class="fab fa-html5"></i>
+                            <i class="fab fa-css3-alt"></i>
+                        </div>
+                    </div>
+                    <div class="project-back">
+                        <a href="https://github.com/username/project2" target="_blank" class="btn">Source Code</a>
+                    </div>
+                </div>
+                <!-- Add more projects as needed -->
+            </div>
+        </section>
+
+        <section id="skills" class="section">
+            <h2 class="animate__animated animate__slideInRight">Skills</h2>
+            <div class="skills-container">
+                <div class="technical-skills animate__animated animate__bounceInLeft">
+                    <h3>Technical Skills</h3>
+                    <div class="skill-item">
+                        <span>Python</span>
+                        <div class="skill-bar">
+                            <div class="skill-progress" style="width: 95%;"></div>
+                        </div>
+                    </div>
+                    <div class="skill-item">
+                        <span>Power Bi</span>
+                        <div class="skill-bar">
+                            <div class="skill-progress" style="width: 90%;"></div>
+                        </div>
+                    </div>
+                    <div class="skill-item">
+                        <span>Html</span>
+                        <div class="skill-bar">
+                            <div class="skill-progress" style="width: 85%;"></div>
+                        </div>
+                    </div>
+                    <div class="skill-item">
+                        <span>CSS</span>
+                        <div class="skill-bar">
+                            <div class="skill-progress" style="width: 80%;"></div>
+                        </div>
+                    </div>
+                </div>
+                <div class="soft-skills animate__animated animate__bounceInRight">
+                    <h3>Soft Skills</h3>
+                    <div class="skill-item">
+                        <span>Teamwork</span>
+                        <div class="skill-bar">
+                            <div class="skill-progress" style="width: 95%;"></div>
+                        </div>
+                    </div>
+                    <div class="skill-item">
+                        <span>Communication</span>
+                        <div class="skill-bar">
+                            <div class="skill-progress" style="width: 90%;"></div>
+                        </div>
+                    </div>
+                    <div class="skill-item">
+                        <span>Problem Solving</span>
+                        <div class="skill-bar">
+                            <div class="skill-progress" style="width: 85%;"></div>
+                        </div>
+                    </div>
+                    <div class="skill-item">
+                        <span>Leadership</span>
+                        <div class="skill-bar">
+                            <div class="skill-progress" style="width: 85%;"></div>
+                        </div>
+                    </div>
+                </div>
+            </div>
+        </section>
+
+        <section id="contact" class="section">
+            <h2 class="animate__animated animate__slideInUp">Contact</h2>
+            <form id="contact-form" class="animate__animated animate__fadeIn">
+                <input type="text" placeholder="Your Name" required>
+                <input type="email" placeholder="Your Email" required>
+                <textarea placeholder="Your Message" required></textarea>
+                <button type="submit" class="btn">Send Message</button>
+            </form>
+        </section>
+    </main>
+
+    <footer>
+        <div class="social-icons animate__animated animate__fadeInBottomLeft">
+            <a href="https://linkedin.com/in/username" target="_blank"><i class="fab fa-linkedin"></i></a>
+            <a href="https://github.com/username" target="_blank"><i class="fab fa-github"></i></a>
+            <a href="mailto:your.email@example.com"><i class="fas fa-envelope"></i></a>
+        </div>
+        <p>&copy; 2025 Your Name. All rights reserved.</p>
+    </footer>
+
+    <!-- Particles.js -->
+    <script src="https://cdn.jsdelivr.net/npm/particles.js@2.0.0/particles.min.js"></script>
+    <!-- Custom JS -->
+    <script src="script.js"></script>
+</body>
+</html>
